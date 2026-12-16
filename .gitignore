@@ -1,0 +1,14 @@
+# Build output
+backend/target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Secrets - never commit these
+.env
+*.local.properties
+application-local.properties
+backend/src/main/resources/application.properties
